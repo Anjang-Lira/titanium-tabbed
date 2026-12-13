@@ -1,0 +1,8 @@
+*.apk
+*.idsig
+*.jks
+*.keystore
+node_modules/
+vanadium/
+fastlane/
+.DS_Store
